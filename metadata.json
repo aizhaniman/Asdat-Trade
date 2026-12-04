@@ -1,0 +1,8 @@
+{
+  "name": "ASDAT TRADE",
+  "description": "Минималистичный интернет-магазин курируемых товаров с личным кабинетом, отзывами, рейтингом, поиском, платежной системой и панелью администратора.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
